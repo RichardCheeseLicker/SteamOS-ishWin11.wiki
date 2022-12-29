@@ -14,7 +14,7 @@ It also installs the following:
 
 Too many customization tools to list! Also helps get rid of some of the Windows bloat and turn off some of the more annoying features.
 
-### Some other tweaks
+# Other Tweaks
 
 * [Search Deflector](https://github.com/spikespaz/search-deflector) - Search the web using the start-menu
 * [Path Copy Copy](https://pathcopycopy.github.io/) - Lets you copy the current path in the context menu (right click) — I’m pretty sure I activated something similar in WinAeroTweaker.
