@@ -2,6 +2,8 @@
 
 > I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
+> Use the sidebar on the right to navigate the guide.
+
 # WARNING!
 
 **This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
