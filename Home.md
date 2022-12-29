@@ -1,8 +1,8 @@
-**To the Guide for a SteamOS–ish Windows 11**
+**Welcome the Guide for a SteamOS–ish Windows 11**
 
-> I’ll be updating this as I discover stuff. So, might be worth the bookmark!
+I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
-> Use the sidebar on the right to navigate the guide.
+Use the sidebar on the right to navigate the guide.
 
 # WARNING!
 
