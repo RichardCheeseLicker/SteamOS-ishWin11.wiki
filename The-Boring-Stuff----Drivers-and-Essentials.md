@@ -1,21 +1,12 @@
-> [Most of the initial set-up portion of this section is covered in the Ultimate Win 11 Guide](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.0-Getting-Started)
+> [Most of the stuff in this section is covered in the Ultimate Win 11 Guide](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.0-Getting-Started)
+
+# [Steamdeck Windows Drivers](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
 
 We’re going to need to install Valve’s official Windows Drivers before we do anything else.
 
-### [Steamdeck Windows Drivers](https://help.steampowered.com/en/faqs/view/6121-ECCD-D643-BAA8)
-
 You’re not going to get very far without them…
 
-### Cut the bloat
-
-Window also comes with a lot of unnecessary bloat. We can take care of that with the following tool.
-
-* [Windows 11 Debloater](https://www.majorgeeks.com/files/details/windows_11_debloater.html) - I suggest just enabling the recommended tweaks. Otherwise you can specify which tweaks you want in the tabs and then running the script in the output section.
-  * The above also runs this [O&O ShutUp10++ Anti-Spy Tool](https://www.oo-software.com/en/shutup10). Control your privacy and how much data you’re willing to share.
-* [Bulk Crap Uninstaller](https://www.bcuninstaller.com/)
-* While that does it thing, you might want to check out the [“Awesome Windows 11 Repository”](https://github.com/awesome-windows11)
-
-### Using Package Managers to Get Set-up Quickly
+# Using Package Managers to Get Set-up Quickly
 
 These let you pick and choose the stuff you want to install quickly! Which one you use is down to preference and what apps are available.
 
@@ -24,7 +15,16 @@ These let you pick and choose the stuff you want to install quickly! Which one y
 * [Chocolatey](https://chocolatey.org/)
 * [ChrisTitusTech’s WinUtil](https://github.com/ChrisTitusTech/winutil)
 
-### Security
+# Cut the bloat
+
+Window also comes with a lot of unnecessary bloat. We can take care of that with the following tool.
+
+* [Windows 11 Debloater](https://www.majorgeeks.com/files/details/windows_11_debloater.html) - I suggest just enabling the recommended tweaks. Otherwise you can specify which tweaks you want in the tabs and then running the script in the output section.
+  * The above also runs this [O&O ShutUp10++ Anti-Spy Tool](https://www.oo-software.com/en/shutup10). Control your privacy and how much data you’re willing to share.
+* [Bulk Crap Uninstaller](https://www.bcuninstaller.com/)
+* While that does it thing, you might want to check out the [“Awesome Windows 11 Repository”](https://github.com/awesome-windows11)
+
+# Security
 
 > [Check out privacytools.io](privacytools.io) if you’re keen on protecting your privacy.
 
@@ -40,7 +40,7 @@ It doesn’t hurt to have a virus scanner though, I recommend one of the followi
 * [MalwareBytes](https://www.malwarebytes.com/)
 * [BitDefender](https://www.bitdefender.co.uk/)
 
-### Enabling TRIM - ADVANCED USERS ONLY
+# Enabling TRIM - ADVANCED USERS ONLY
 
 **PROCEEED WITH CAUTION! DO NOT ENABLE TRIM ON THE SD CARD!**
 
@@ -71,7 +71,7 @@ Run command prompt as admin, type the following and hit enter:
 
 Run `fsutil behavior query DisableDeleteNotify` to check it’s working.
 
-### A Manual Approach to Getting Up and Running
+# A Manual Approach to Getting Up and Running
 
 Here’s some of the main essentials that apps may ask you to install sometime in the future.
 
