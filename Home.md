@@ -1,4 +1,4 @@
-**Welcome the Guide for a SteamOS–ish Windows 11**
+# Welcome the Guide for a SteamOS–ish Windows 11
 
 I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
