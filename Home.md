@@ -6,7 +6,7 @@
 
 **This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
 
-**Within this guide, you will find the tools to tweak and debloat Windows. You do so at your own risk.**
+**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, run and install them at your own risk.**
 
 _This should all work with windows 10... but I haven't tested that..._
 
