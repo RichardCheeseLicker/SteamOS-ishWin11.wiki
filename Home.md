@@ -47,6 +47,53 @@ These let you pick and choose the stuff you want to install quickly! Which one y
 * [Chocolatey](https://chocolatey.org/)
 * [ChrisTitusTech’s WinUtil](https://github.com/ChrisTitusTech/winutil)
 
+### Security
+
+> [Check out privacytools.io](privacytools.io) if you’re keen on protecting your privacy.
+
+Provided you don't do anything wacky, or go on super sketchy sites, the following set-up should work fine:
+
+* [Turn on Microsoft Defender](https://learn.microsoft.com/en-us/mem/intune/user-help/turn-on-defender-windows)
+* [Turn on Windows Firewall](https://learn.microsoft.com/en-us/mem/intune/user-help/you-need-to-enable-defender-firewall-windows)
+
+Utilise common-sense and you should live a mostly malware free life.
+
+It doesn’t hurt to have a virus scanner though, I recommend one of the following two in terms of ease-of-use and functionality, but everyone will have their own preference:
+
+* [MalwareBytes](https://www.malwarebytes.com/)
+* [BitDefender](https://www.bitdefender.co.uk/)
+
+### Enabling TRIM - ADVANCED USERS ONLY
+
+**PROCEEED WITH CAUTION! DO NOT ENABLE TRIM ON THE SD CARD!**
+
+For SSD efficiency and to increase the lifespan, you may want to Enable TRIM.
+
+[What the hell is TRIM?](https://uk.crucial.com/articles/about-ssd/what-is-trim)
+
+If you're asking the above question, then you should carefully read the above before you do the below.
+
+**Check if TRIM is enabled:**
+
+* Click on Windows icon and type "cmd"
+* Right-click "Command Prompt" and choose "Run as administrator".
+* Enter the following command:
+* fsutil behavior query DisableDeleteNotify
+* PowerShell
+* Hit enter. Results explained below:
+
+`DisableDeleteNotify = 1, TRIM is currently disabled on your device.`
+
+`DisableDeleteNotify = 0, the TRIM support is enabled on your SSD.`
+
+**Enable TRIM**
+
+Run command prompt as admin, type the following and hit enter:
+
+`fsutil behavior set DisableDeleteNotify 0`
+
+Run `fsutil behavior query DisableDeleteNotify` to check it’s working.
+
 ### A Manual Approach to Getting Up and Running
 
 Here’s some of the main essentials that apps may ask you to install sometime in the future.
@@ -81,13 +128,13 @@ Too many customization tools to list! Also helps get rid of some of the Windows 
 * [Don’t forget to check out the tweaks in the ultimate Windows guide too](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.2-Windows-OS-Tweaks)
   * [And the QOL improvements too](https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki/1.7-Quality-of-Life-Improvements)
 
-## Zip tools
+### Zip tools
 
 * [7Zip - imo the best archive tool](https://www.7-zip.org/)
 * [Nanazip](https://github.com/M2Team/NanaZip) - a more modern-like fork of 7-zip.
   * Thanks to /u/[nightmareanatomy](https://reddit.com/r/WindowsOnDeck/comments/zxssoz/_/j22k4yn/?context=1) for bringing this one to my attention.
 
-## Password Managers
+### Password Managers
 
 Save yourself the trouble of having to type in login details to the game clients you have installed. Copy and paste them, or auto-fill them instead!
 
@@ -95,16 +142,16 @@ Save yourself the trouble of having to type in login details to the game clients
 * [1Password is also great](https://1password.com/)
 * [KeepassXC](https://keepassxc.org/) - this application is free, but not as user friendly as the above two. 
 
-## [Bleachbit](https://www.bleachbit.org/) - Keep your system clean
+### [Bleachbit](https://www.bleachbit.org/) - Keep your system clean
 
-## [WSL 2.0](https://learn.microsoft.com/en-us/windows/wsl/install) - Linux on Windows
+### [WSL 2.0](https://learn.microsoft.com/en-us/windows/wsl/install) - Linux on Windows
 
 Install a Linux distribution on Windows so you can run Linux applications
 
 * [Windows Subsystem for Linux](https://www.microsoft.com/store/productId/9P9TQF7MRM4R) - Microsoft Store
 * [Guide on running Linux on Windows](https://learn.microsoft.com/en-us/cpp/porting/porting-from-unix-to-win32?view=msvc-170)
 
-## Media Player
+### Media Player
 
 * [VLC Player - practically plays any media you throw at it](https://www.videolan.org/)
 * [Notepad++](https://notepad-plus-plus.org/) - Because Notepad is just okay...
@@ -121,22 +168,6 @@ Install a Linux distribution on Windows so you can run Linux applications
   * https://www.reddit.com/r/software/comments/plgy48/what_i_doinstall_on_every_windows_pc_software/
   * https://www.reddit.com/r/windows/comments/sfw8ca/must_have_appsprograms/
   * https://www.reddit.com/r/Windows10/comments/mocvwp/lets_talk_about_must_have_applications_that_you/
-
-### Security
-
-> [Check out privacytools.io](privacytools.io) if you’re keen on protecting your privacy.
-
-Provided you don't do anything wacky, or go on super sketchy sites, the following set-up should work fine:
-
-* [Turn on Microsoft Defender](https://learn.microsoft.com/en-us/mem/intune/user-help/turn-on-defender-windows)
-* [Turn on Windows Firewall](https://learn.microsoft.com/en-us/mem/intune/user-help/you-need-to-enable-defender-firewall-windows)
-
-Utilise common-sense and you should live a mostly malware free life.
-
-It doesn’t hurt to have a virus scanner though, I recommend one of the following two in terms of ease-of-use and functionality, but everyone will have their own preference:
-
-* [MalwareBytes](https://www.malwarebytes.com/)
-* [BitDefender](https://www.bitdefender.co.uk/)
 
 ### Browsers and Extensions
 
@@ -216,7 +247,24 @@ Individual game clients:
 * [GOG Galaxy](https://www.gog.com/galaxy) - not all too different from Playnite
 * [Ubisoft Connect](https://ubisoftconnect.com/en-GB/)
 * [Xbox App](https://www.xbox.com/en-AU/apps/xbox-app-for-pc) - integrates with Xbox Game Pass - so you can access the entire catalogue.
-* Cloud gaming services to check out.
-* [Xbox Cloud Gaming](https://www.xbox.com/en-us/play)
-* [PlayStation Plus Game Streams](https://www.playstation.com/en-gb/support/subscriptions/ps-plus-pc/) - formerly "PS Now"
-* [GeForce Now](https://www.nvidia.com/en-us/geforce-now/)
+* Cloud gaming services to check out:
+  * [Xbox Cloud Gaming](https://www.xbox.com/en-us/play)
+  * [PlayStation Plus Game Streams](https://www.playstation.com/en-gb/support/subscriptions/ps-plus-pc/) - formerly "PS Now"
+  * [GeForce Now](https://www.nvidia.com/en-us/geforce-now/)
+
+# Emudeck replacement: [RetroBat](https://github.com/kaylh/RetroBat)
+
+It utilises [EmulationStation.](https://emulationstation.org/)
+
+Alternatively, individually installing these should cover all bases:
+
+* [Retroarch](https://www.retroarch.com/) - should cover essentially all emulators except some of the below.
+* [PPSSPP](https://www.ppsspp.org/) - PSP emu
+* [PCSX2](https://pcsx2.net/) - PS2 emu
+* [RPCS3](https://rpcs3.net/) - PS3 emu
+* [Vita3K](https://vita3k.org/) - PS Vita emu
+* [Xemu](https://xemu.app/) - Xbox emu
+* [Dolphin](https://dolphin-emu.org/) - Gamecube / Wii
+
+You'll have to find the BIOS and Roms yourself, I'm afraid!
+
