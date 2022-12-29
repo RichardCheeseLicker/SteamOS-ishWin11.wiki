@@ -54,7 +54,7 @@ Individual game clients:
   * [PlayStation Plus Game Streams](https://www.playstation.com/en-gb/support/subscriptions/ps-plus-pc/) - formerly "PS Now"
   * [GeForce Now](https://www.nvidia.com/en-us/geforce-now/)
 
-# Emudeck replacement: [RetroBat](https://github.com/kaylh/RetroBat)
+# [RetroBat](https://github.com/kaylh/RetroBat) - An Emudeck Replacement
 
 It utilises [EmulationStation.](https://emulationstation.org/)
 
