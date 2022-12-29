@@ -1,10 +1,10 @@
 # Welcome the Guide for a SteamOS–ish Windows 11
 
+**This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
+
 I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
 Use the sidebar on the right to navigate the guide.
-
-**This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
 
 ### WARNING!
 
