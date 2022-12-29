@@ -2,7 +2,11 @@
 
 > I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
-**This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
+**NOTE:
+
+This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.
+
+Within this guide, you will find the tools to tweak and debloat Windows. You do so at your own risk.**
 
 _This should all work with windows 10... but I haven't tested that..._
 
