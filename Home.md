@@ -4,6 +4,16 @@ I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
 Use the sidebar on the right to navigate the guide.
 
+**This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
+
+### WARNING!
+
+**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, run and install them at your own risk.**
+
+_This should all work with windows 10... but I haven't tested that..._
+
+Okay, let’s get started!
+
 # How to install Windows 11
 
 If you’re after a guide on how to install and setup Windows 11, that's been extensively covered here:
@@ -17,13 +27,4 @@ You may need one of these tools:
  * [Windows Media Creation Tool](https://support.microsoft.com/en-us/windows/create-installation-media-for-windows-99a58364-8c02-206f-aa6f-40c3b507420d)
  * [Windows 11 ISO](https://www.google.com/search?q=windows+iso)
 
-# WARNING!
-
-**This is a guide that I hope will get you as close to the SteamOS experience as possible and also give you the best Windows experience possible.**
-
-**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, run and install them at your own risk.**
-
-_This should all work with windows 10... but I haven't tested that..._
-
-Okay, let’s get started!
 
