@@ -8,11 +8,7 @@ Use the sidebar on the right to navigate the guide.
 
 ### WARNING!
 
-**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, run and install them at your own risk.**
-
-_This should all work with windows 10... but I haven't tested that..._
-
-Okay, let’s get started!
+**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, you run and install them at your own risk.**
 
 # How to install Windows 11
 
