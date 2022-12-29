@@ -10,10 +10,9 @@
 
 _This should all work with windows 10... but I haven't tested that..._
 
-This is not a guide about how to setup Windows 11, that's been extensively covered in many articles, such as these two:
+This is not a guide about how to install and setup Windows 11, that's been extensively covered here:
  
 * https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki
-* https://www.reviewed.com/laptops/features/how-install-windows-steam-deck
  
 If you're following those guides, you may need one of these tools -- which one you use will depend on the guide you use:
  * [Rufus](https://rufus.ie/en/)
