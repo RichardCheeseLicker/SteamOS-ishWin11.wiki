@@ -16,6 +16,10 @@ If you’re after a guide on how to install and setup Windows 11, that's been ex
  
 * https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki
 
+You can automate a lot of the set-up phase with this handy script by CelesteHeartson:
+
+* https://github.com/CelesteHeartsong/SteamDeckAutomatedInstall/releases
+
 You may need one of these tools:
 
  * [Rufus](https://rufus.ie/en/)
