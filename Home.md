@@ -15,6 +15,11 @@ Use the sidebar on the right to navigate the guide.
 If you’re after a guide on how to install and setup Windows 11, that's been extensively covered here:
  
 * https://github.com/baldsealion/Steamdeck-Ultimate-Windows11-Guide/wiki
+* Dual-boot tutorial here: https://www.youtube.com/watch?v=KaviK55od6Y
+
+Note: if you want to avoid having to sign-in with a Microsoft account, you'll probably want to tick the "Remove requirement for an online Microsoft Account" in Rufus. Other workarounds here:
+
+https://www.tomshardware.com/how-to/install-windows-11-without-microsoft-account
 
 You can automate a lot of the set-up phase with this handy script by CelesteHeartson:
 
