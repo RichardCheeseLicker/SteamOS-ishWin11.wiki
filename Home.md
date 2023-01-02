@@ -6,9 +6,9 @@ I’ll be updating this as I discover stuff. So, might be worth the bookmark!
 
 Use the sidebar on the right to navigate the guide.
 
-### WARNING!
+### DISCLAIMER
 
-**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. While I personally use the applications I’ve linked to, you run and install them at your own risk.**
+**Within this guide, you will find closed and open source tools that help tweak and debloat Windows. I won't be held responsible for bricking your Steamdeck ya-da-ya-da. In short, you run and install them at your own risk.**
 
 # How to install Windows 11
 
